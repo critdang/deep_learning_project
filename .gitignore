@@ -1,0 +1,38 @@
+# Data folders - too large to commit
+Data/
+Detected_Data/
+dataset_faces_try_augmented/
+
+# Model files - large binary files
+*.h5
+models/
+
+# Python cache and environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Logs
+*.log
+workflow_log.txt
+
+# Output files from notebook execution
+*_output.ipynb

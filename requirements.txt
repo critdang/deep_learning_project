@@ -1,0 +1,32 @@
+# Deep Learning Face Recognition Workflow - Requirements
+# Install all dependencies with: pip install -r requirements.txt
+
+# Core Data Science & ML
+numpy>=1.21.0
+pandas>=1.3.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+scikit-learn>=0.24.0
+
+# Deep Learning
+tensorflow>=2.8.0  # Core deep learning framework
+keras>=2.8.0      # High-level API (included with TensorFlow)
+
+# Image Processing
+opencv-python>=4.5.0
+Pillow>=8.0.0
+
+# Jupyter Notebook Support
+jupyter>=1.0.0
+nbconvert>=6.0.0
+ipykernel>=6.0.0
+
+# Utilities
+tqdm>=4.60.0      # Progress bars
+requests>=2.25.0  # HTTP requests (for downloading models)
+
+# Optional but recommended for better performance
+# Uncomment the following if you have NVIDIA GPU and want CUDA support:
+# tensorflow-gpu>=2.8.0  # GPU-accelerated TensorFlow
+# cudatoolkit=11.2
+# cunn>=8.1.0
